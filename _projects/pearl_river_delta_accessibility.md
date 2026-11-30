@@ -6,7 +6,7 @@ layout: project
 permalink: /projects/pearl-river-delta-accessibility/
 selected: y
 category: transportation-planning
-order: 5
+order: 6
 materials: true
 output_types:
   - Funded
