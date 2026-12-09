@@ -1,6 +1,6 @@
 ---
 title: "Spatial Equity of Public Library Resources Using the Gaussian Two-Step Floating Catchment Area Method"
-thumbnail: /assets/img/library-accessibility-ga2sfca.png
+thumbnail: /assets/img/library-accessibility-ga2sfca.jpg
 thumbnail_fit: contain
 layout: project
 permalink: /projects/library-accessibility-equity/
@@ -8,7 +8,6 @@ selected: y
 category: transportation-planning
 order: 5
 materials: true
-authors: "Hong Wei, Xiyue Xie, <b>Shasha Tian</b>, Xule Xiao, and Chuying Yu"
 output_types:
   - Coursework
 year: "2019"

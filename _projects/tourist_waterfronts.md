@@ -1,5 +1,5 @@
 ---
-title: "Understanding Tourist Perceptions of Urban Waterfronts"
+title: "Perceptions of Urban Waterfronts through Online Reviews: Evidence from Shanghai"
 thumbnail: /assets/img/tourist-waterfronts-mobile.jpg
 layout: project
 permalink: /projects/tourist-waterfronts/

@@ -1,5 +1,5 @@
 ---
-title: "User Profiling and Spatial Preference Analysis of Music Festival Attendees"
+title: "A Study on Enhancing Cultural, Sports, and Tourism Traffic and Consumption Growth: A Case Study of Huangpu District, Shanghai"
 thumbnail: /assets/img/music-festival-attendees-mobile.jpg
 layout: project
 permalink: /projects/music-festival-attendees/

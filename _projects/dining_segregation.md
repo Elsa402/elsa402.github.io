@@ -1,5 +1,5 @@
 ---
-title: "From Residential Segregation to Dining Segregation: Evidence from Restaurant Visits in U.S. Cities"
+title: "Mobile Location Data Reveal Dining Segregation across U.S. Cities"
 thumbnail: /assets/img/dining-segregation-thumb.png
 thumbnail_fit: contain
 layout: project

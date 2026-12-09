@@ -1,5 +1,5 @@
 ---
-title: "A Space Syntax-Based Accessibility Analysis of the Pearl River Delta"
+title: "Transport Accessibility and Land-Use Coupling in the Pearl River Delta: A Regional Space Syntax Analysis"
 thumbnail: /assets/img/space-syntax-thumb.png
 thumbnail_fit: contain
 layout: project

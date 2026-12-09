@@ -1,5 +1,5 @@
 ---
-title: "Decision Making Factors of Travelers of Coach and High-speed Rail"
+title: "Passenger Mode Choice between High-Speed Rail and Intercity Coach Services"
 thumbnail: /assets/img/HSR_3-optimized.jpg
 thumbnail_fit: contain
 layout: project

@@ -567,31 +567,34 @@ title: Home
 
   <div class="research-framework" aria-label="Research data, methods, and applications">
     <section class="research-framework-column framework-data">
-      <h5>Data Types</h5>
+      <h5>Data Sources</h5>
       <div class="research-framework-list">
-        <div class="research-framework-card"><strong>Textual Data</strong><span aria-hidden="true">&nbsp;</span></div>
-        <div class="research-framework-card"><strong>Morphological Data</strong><span aria-hidden="true">&nbsp;</span></div>
-        <div class="research-framework-card"><strong>Spatiotemporal Data</strong><span aria-hidden="true">&nbsp;</span></div>
-        <div class="research-framework-card"><strong>Socioeconomic Statistics</strong><span aria-hidden="true">&nbsp;</span></div>
+        <div class="research-framework-card"><strong>Mobility</strong><span>Signaling Records · Activity Density · Travel Surveys</span></div>
+        <div class="research-framework-card"><strong>Urban Form</strong><span>POIs · Road Networks · Land Use</span></div>
+        <div class="research-framework-card"><strong>Text &amp; Imagery</strong><span>Online Reviews · Geotagged Photos · Policy Documents</span></div>
+        <div class="research-framework-card"><strong>Socioeconomic Indicators</strong><span>Census · Land Prices · Industrial Statistics · Maps</span></div>
+        <div class="research-framework-card"><strong>Environment</strong><span>Fuel Consumption · Emission Factors · Satellite Imagery</span></div>
       </div>
     </section>
 
     <section class="research-framework-column framework-methods">
       <h5>Methods</h5>
       <div class="research-framework-list">
-        <div class="research-framework-card"><strong>Spatiotemporal Data Mining</strong><span aria-hidden="true">&nbsp;</span></div>
-        <div class="research-framework-card"><strong>Artificial Intelligence</strong><span aria-hidden="true">&nbsp;</span></div>
-        <div class="research-framework-card"><strong>Advanced Statistics</strong><span aria-hidden="true">&nbsp;</span></div>
-        <div class="research-framework-card"><strong>Data Visualization</strong><span aria-hidden="true">&nbsp;</span></div>
+        <div class="research-framework-card"><strong>Transport Accessibility Analysis</strong><span>Discrete Choice Modeling · Ga2SFCA · Space Syntax</span></div>
+        <div class="research-framework-card"><strong>Spatiotemporal Analysis</strong><span>Hotspot Detection · Spatial Patterns · Temporal Change</span></div>
+        <div class="research-framework-card"><strong>Statistical Modeling</strong><span>Regression · SEM · Decomposition Analysis</span></div>
+        <div class="research-framework-card"><strong>Text Mining</strong><span>NLP · Sentiment Analysis · Topic Modeling</span></div>
+        <div class="research-framework-card"><strong>Computer Vision</strong><span>Image Labeling · Visual Semantics · Activity Clustering</span></div>
+        <div class="research-framework-card"><strong>Digital Prototyping</strong><span>Knowledge Curation · App Development · Interactive Interfaces</span></div>
       </div>
     </section>
 
     <section class="research-framework-column framework-applications">
       <h5>Applications</h5>
       <div class="research-framework-list">
-        <div class="research-framework-card"><strong>Travel Behavior and Urban Equity</strong><span aria-hidden="true">&nbsp;</span></div>
-        <div class="research-framework-card"><strong>Environmental Sustainability</strong><span aria-hidden="true">&nbsp;</span></div>
-        <div class="research-framework-card"><strong>Urban AI and Digital Applications</strong><span aria-hidden="true">&nbsp;</span></div>
+        <div class="research-framework-card"><strong>Mobility &amp; Urban Equity</strong><span>Travel Mode Choice · Accessibility Analysis · Gender-Inclusive Planning · Experienced Segregation</span></div>
+        <div class="research-framework-card"><strong>Environmental Sustainability</strong><span>Carbon Emissions · Wildfires · Low-Carbon Planning</span></div>
+        <div class="research-framework-card"><strong>Urban AI, Digital Applications</strong><span>Tourism Perception · Computer Vision · Knowledge Apps</span></div>
       </div>
     </section>
   </div>
@@ -606,7 +609,7 @@ title: Home
   </div>
 
   <section class="research-theme" id="travel-behavior-urban-equity">
-    <h5><span>01 /</span> Travel Behavior and Urban Equity</h5>
+    <h5><span>01 /</span> Mobility &amp; Urban Equity</h5>
     <div class="project-grid">
       {% assign transportation_projects = site.projects | where: "category", "transportation-planning" %}
       {% assign transportation_projects = transportation_projects | sort: "order" %}
@@ -628,7 +631,7 @@ title: Home
   </section>
 
   <section class="research-theme" id="urban-ai-digital-applications">
-    <h5><span>03 /</span> Urban AI and Digital Applications</h5>
+    <h5><span>03 /</span> Urban AI, Digital Applications</h5>
     <div class="project-grid">
       {% assign cultural_projects = site.projects | where: "category", "cultural-tourism-research" %}
       {% assign cultural_projects = cultural_projects | sort: "order" %}

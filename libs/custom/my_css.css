@@ -77,8 +77,8 @@ h4 {
   gap: 10px;
 }
 .research-framework-card {
-  min-height: 72px;
-  padding: 14px 10px 10px;
+  min-height: 94px;
+  padding: 15px 12px 12px;
   border: 1px solid;
   border-radius: 10px;
   box-sizing: border-box;
@@ -94,31 +94,22 @@ h4 {
   line-height: 1.35;
 }
 .research-framework-card span {
-  min-height: 1em;
-  margin-top: 5px;
+  min-height: 2.7em;
+  margin-top: 7px;
   font-size: 11px;
-  line-height: 1;
+  line-height: 1.35;
+  color: rgba(51, 0, 111, .68);
 }
-.framework-data {
-  color: #486d60;
-}
-.framework-data .research-framework-card {
-  border-color: #c7d8d1;
-  background: #f2f7f5;
-}
-.framework-methods {
-  color: #765b38;
-}
-.framework-methods .research-framework-card {
-  border-color: #ded0be;
-  background: #faf7f3;
-}
+.framework-data,
+.framework-methods,
 .framework-applications {
-  color: #3f607d;
+  color: #33006f;
 }
+.framework-data .research-framework-card,
+.framework-methods .research-framework-card,
 .framework-applications .research-framework-card {
-  border-color: #c8d5e1;
-  background: #f3f6f9;
+  border-color: rgba(51, 0, 111, .24);
+  background: #fbf9fd;
 }
 .research-output-legend {
   display: grid;

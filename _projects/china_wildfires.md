@@ -1,5 +1,5 @@
 ---
-title: "Spatiotemporal Evolution Layout and Driving Factors of Wildfires in China"
+title: "Research on the Spatiotemporal Evolution Patterns and Influencing Factors of Forest Fires in China"
 thumbnail: /assets/img/china-wildfires-thumb.jpg
 layout: project
 permalink: /projects/china-wildfires/
