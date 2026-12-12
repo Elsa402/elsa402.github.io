@@ -10,5 +10,5 @@ order: 1
 output_types:
   - Paper
 year: "Ongoing"
-location: "U.S. Cities"
+location: "the U.S."
 ---
